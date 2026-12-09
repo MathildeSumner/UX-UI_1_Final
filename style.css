@@ -219,3 +219,95 @@ footer a:focus-visible {
         scroll-behavior: auto;
     }
 }
+
+
+.section {
+    padding: 48px 40px;
+}
+
+#research {
+    border-top: 1px solid var(--sage);
+}
+
+.research-image {
+    max-width: 900px;
+    margin: 32px auto;
+}
+
+.research-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: var(--cocoa);
+    margin-top: 12px;
+    text-align: center;
+}
+
+.pain-point-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 24px 0 40px;
+}
+
+.pain-point {
+    background-color: var(--sage);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.point-number {
+    color: var(--forest);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.pain-point h4 {
+    color: var(--forest);
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.pain-point p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.hmw {
+    background-color: var(--forest);
+    color: var(--cream);
+    padding: 32px;
+    border-radius: 12px;
+}
+
+.hmw .eyebrow {
+    color: var(--sage);
+    margin: 0 0 12px;
+}
+
+.hmw h3 {
+    color: var(--cream);
+    font-size: 26px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+@media (max-width: 800px) {
+    .section {
+        padding: 32px 24px;
+    }
+
+    .pain-point-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hmw {
+        padding: 24px;
+    }
+}
