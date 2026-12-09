@@ -476,3 +476,90 @@ figcaption {
         transition: none;
     }
 }
+
+#evaluation {
+    border-top: 1px solid var(--sage);
+}
+
+.testing-image {
+    max-width: 650px;
+    margin: 32px auto 48px;
+}
+
+.testing-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.feedback-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 32px 0;
+}
+
+.feedback-heading {
+    background-color: var(--forest);
+    color: var(--cream);
+    padding: 16px 24px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.feedback-card,
+.improvement-card {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.feedback-card {
+    background-color: white;
+    border: 1px solid var(--sage);
+}
+
+.improvement-card {
+    background-color: var(--sage);
+}
+
+.feedback-grid h4 {
+    color: var(--forest);
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.feedback-grid p {
+    font-size: 16px;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .feedback-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feedback-heading {
+        display: none;
+    }
+
+    .feedback-card::before {
+        content: "User feedback";
+        color: var(--cocoa);
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    .improvement-card::before {
+        content: "Design improvement";
+        color: var(--forest);
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    .improvement-card {
+        margin-bottom: 16px;
+    }
+}
