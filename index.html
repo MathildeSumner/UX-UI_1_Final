@@ -1,757 +1,509 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cheyenne Mountain Zoo | UX Case Study</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
-
-<body>
-
-    <a class="skip-link" href="#main">Skip to main content</a>
-
-    <header>
-        <div class="header-content">
-            <span class="name">Mathilde Sumner</span>
-            <nav aria-label="Main navigation">
-                <a href="#overview">Overview</a>
-                <a href="#research">Research</a>
-                <a href="#design">Design</a>
-                <a href="#evaluation">Evaluation</a>
-                <a href="#reflection">Reflection</a>
-            </nav>
-        </div>
-    </header>
-
-    <main id="main">
-
-        <section class="hero">
-            <div class="hero-text">
-                <p class="eyebrow">UX/UI DESIGN · CASE STUDY</p>
-
-                <h1>Cheyenne Mountain Zoo</h1>
-
-                <p class="subtitle">
-                    Redesigning the online zoo experience
-                </p>
-
-                <p>
-                    A user-centered website redesign focused on
-                    simplifying the ticket purchasing experience
-                    and improving website navigation.
-                </p>
-
-                <a class="prototype-button"
-                   href="https://www.figma.com/design/lBHwcOjrBcPzTqvx83upCj/Tilly-Sumner?node-id=1-61&amp;t=VNoy0U3s6c8VHDYm-1"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Figma design ↗
-                </a>
-
-            </div>
-
-            <div class="hero-image">
-                <img src="Images/Final Images/Home page.png"
-                     alt="Final redesigned Cheyenne Mountain Zoo homepage">
-            </div>
-        </section>
-
-        <div class="project-details">
-            <div>
-                <h2>Role</h2>
-                <p>UX/UI designer and researcher</p>
-            </div>
-
-            <div>
-                <h2>Tools</h2>
-                <p>Figma, FigJam</p>
-            </div>
-
-            <div>
-                <h2>Project type</h2>
-                <p>Website redesign</p>
-            </div>
-
-            <div>
-                <h2>Timeline</h2>
-                <p>Fall 2026</p>
-            </div>
-        </div>
-
-        <section class="section" id="overview">
-
-            <p class="eyebrow">01 — INTRODUCTION</p>
-
-            <h2>Project overview</h2>
-
-            <h3>Summary</h3>
-
-            <p>
-                For this project, I redesigned the Cheyenne Mountain
-                Zoo's homepage and ticket purchasing experience to
-                make the website easier to navigate and use. Through
-                research, wireframing, prototyping, and user testing,
-                I developed a high fidelity interactive prototype
-                that simplifies the ticket purchasing process while
-                creating a more visually cohesive website.
-            </p>
-
-            <h3>My role</h3>
-
-            <p>
-                I was the sole designer and researcher for this
-                project. I was responsible for conducting usability
-                testing, identifying pain points, developing
-                wireframes, creating an interactive prototype in
-                Figma, and refining my designs based on user feedback.
-            </p>
-
-            <h3>The challenge</h3>
-
-            <p>
-                The goal of this project was to simplify the process
-                of purchasing zoo admission tickets, particularly
-                for visitors without a membership or account.
-                I wanted to create a more intuitive experience
-                while maintaining the zoo's identity and making
-                important visitor information easy to find.
-                The scope of the project was limited to a desktop
-                redesign of the homepage and ticket purchasing flow.
-            </p>
-
-        </section>
-
-        <section class="section" id="research">
-
-            <p class="eyebrow">02 — RESEARCH</p>
-
-            <h2>Understanding the existing experience</h2>
-
-            <h3>Usability testing of the current website</h3>
-
-            <p>
-                I began this project by conducting usability testing on the
-                existing Cheyenne Mountain Zoo website to better understand
-                the challenges users faced when purchasing tickets. I organized
-                the feedback into an affinity map to identify common pain
-                points. Users found the homepage overwhelming, struggled to
-                locate ticket prices, and felt that purchasing tickets required
-                too many steps. The inconsistent appearance of the checkout
-                process also raised concerns about trustworthiness. These
-                findings helped me identify opportunities to simplify the
-                purchasing process and improve the overall experience.
-            </p>
-
-            <figure class="research-image">
-                <a href="Images/AffinityMap.png"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    <img src="Images/AffinityMap.png"
-                         alt="Enlarge the affinity map of usability testing feedback">
-                </a>
-
-                <figcaption>
-                    Affinity map of feedback from the original website.
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Cheyenne Mountain Zoo | UX Case Study
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Skip to main content
+  </a>
+  <header>
+   <div class="header-content">
+    <span class="name">
+     Mathilde Sumner
+    </span>
+    <nav aria-label="Main navigation">
+     <a href="#overview">
+      Overview
+     </a>
+     <a href="#research">
+      Research
+     </a>
+     <a href="#design">
+      Design
+     </a>
+     <a href="#evaluation">
+      Evaluation
+     </a>
+     <a href="#reflection">
+      Reflection
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main id="main">
+   <section class="hero">
+    <div class="hero-text">
+     <p class="eyebrow">
+      UX/UI DESIGN · CASE STUDY
+     </p>
+     <h1>
+      Cheyenne Mountain Zoo
+     </h1>
+     <p class="subtitle">
+      Redesigning the online zoo experience
+     </p>
+     <a class="prototype-button" href="https://www.figma.com/design/lBHwcOjrBcPzTqvx83upCj/Tilly-Sumner?node-id=1-61&amp;t=VNoy0U3s6c8VHDYm-1" rel="noopener noreferrer" target="_blank">
+      View Figma design ↗
+     </a>
+    </div>
+    <div class="hero-image">
+     <img alt="Final redesigned Cheyenne Mountain Zoo homepage" src="Images/Final Images/Home page.png"/>
+    </div>
+   </section>
+   <div class="project-details">
+    <div>
+     <h2>
+      Role
+     </h2>
+     <p>
+      UX/UI designer and researcher
+     </p>
+    </div>
+    <div>
+     <h2>
+      Tools
+     </h2>
+     <p>
+      Figma, FigJam
+     </p>
+    </div>
+    <div>
+     <h2>
+      Project type
+     </h2>
+     <p>
+      Website redesign
+     </p>
+    </div>
+    <div>
+     <h2>
+      Timeline
+     </h2>
+     <p>
+      Fall 2026
+     </p>
+    </div>
+   </div>
+   <section class="section" id="overview">
+    <p class="eyebrow">
+     01 — INTRODUCTION
+    </p>
+    <h2>
+     Project overview
+    </h2>
+    <h3>
+     Summary
+    </h3>
+    <p>
+     For this project, I redesigned the Cheyenne Mountain Zoo's homepage and ticket purchasing flow to make the website easier to navigate and buy tickets. Through research, wireframing, prototyping, and user testing, I developed a high fidelity interactive prototype that simplifies the ticket purchasing flow and created a more visually cohesive website.
+    </p>
+    <h3>
+     My role
+    </h3>
+    <p>
+     I was the designer and researcher for this project. I was responsible for conducting usability testing, identifying pain points, developing wireframes, creating an interactive prototype in Figma, and refining my designs based on feedback
+    </p>
+    <h3>
+     The challenge
+    </h3>
+    <p>
+     The goal of this project was to simplify the process of purchasing zoo admission tickets, mainly for visitors without a membership or account. I wanted to make it a more intuitive experience and made important information easy to find. The scope of the project was for a desktop redesign of the homepage and ticket purchasing flow and one additional page (the zoo map).
+    </p>
+   </section>
+   <section class="section" id="research">
+    <p class="eyebrow">
+     02 — RESEARCH
+    </p>
+    <h2>
+     Understanding the existing experience
+    </h2>
+    <h3>
+     Usability testing of the current website
+    </h3>
+    <p>
+     I began this project by conducting usability testing on the existing Cheyenne Mountain Zoo website to understand the challenges that users faced when purchasing tickets. I organized the feedback into an affinity map in order to identify common pain points. Users found the homepage overwhelming (too many words and information), struggled to locate ticket prices, and felt that purchasing tickets had too many steps. The inconsistent appearance of the checkout process also raised concerns about trustworthiness. These findings helped me identify opportunities to simplify the purchasing flow and improve the overall experience.
+    </p>
+    <figure class="research-image">
+     <a href="Images/AffinityMap.png" rel="noopener noreferrer" target="_blank">
+      <img alt="Enlarge the affinity map of usability testing feedback" src="Images/AffinityMap.png"/>
+     </a>
+     <figcaption>
+      Affinity map of feedback from the original website.
                     Click to enlarge.
-                </figcaption>
-            </figure>
-
-            <h3>Key pain points</h3>
-
-            <div class="pain-point-grid">
-
-                <div class="pain-point">
-                    <span class="point-number">01</span>
-                    <h4>Overwhelming content</h4>
-                    <p>
-                        The homepage was long and repetitive, making
-                        important information difficult to locate.
-                    </p>
-                </div>
-
-                <div class="pain-point">
-                    <span class="point-number">02</span>
-                    <h4>Complicated ticket purchasing</h4>
-                    <p>
-                        Purchasing tickets required too many steps,
-                        particularly when selecting a date and time.
-                    </p>
-                </div>
-
-                <div class="pain-point">
-                    <span class="point-number">03</span>
-                    <h4>Unclear ticket information</h4>
-                    <p>
-                        Users struggled to find ticket prices and
-                        adjust the quantity of tickets.
-                    </p>
-                </div>
-
-                <div class="pain-point">
-                    <span class="point-number">04</span>
-                    <h4>Inconsistent checkout</h4>
-                    <p>
-                        Being redirected to an unfamiliar website
-                        made the checkout process feel less trustworthy.
-                    </p>
-                </div>
-
-            </div>
-
-            <div class="hmw">
-                <p class="eyebrow">HOW MIGHT WE</p>
-                <h3>
-                    How might we limit the amount of steps users
+     </figcaption>
+    </figure>
+    <div class="hmw">
+     <p class="eyebrow">
+      HOW MIGHT WE
+     </p>
+     <h3>
+      How might we limit the amount of steps users
                     must take to buy tickets?
-                </h3>
-            </div>
-
-        </section>
-
-        <section class="section" id="design">
-
-            <p class="eyebrow">03 — DESIGN</p>
-
-            <h2>Developing the redesign</h2>
-
-            <h3>Problem statement</h3>
-
-            <div class="problem-statement">
-                <p>
-                    Visitors purchasing general admission tickets to the
+     </h3>
+    </div>
+   </section>
+   <section class="section" id="design">
+    <p class="eyebrow">
+     03 — DESIGN
+    </p>
+    <h2>
+     Developing the redesign
+    </h2>
+    <h3>
+     Problem statement
+    </h3>
+    <div class="problem-statement">
+     <p>
+      Visitors purchasing general admission tickets to the
                     Cheyenne Mountain Zoo need a clear, efficient, and
                     trustworthy purchasing experience because the existing
                     website makes important ticket information difficult
                     to find and requires users to navigate through
                     unnecessary steps.
-                </p>
-            </div>
-
-            <h3>Task flow</h3>
-
-            <p>
-                Before creating my wireframes, I developed a task flow
-                to outline the steps a user would take to purchase
-                tickets to the Cheyenne Mountain Zoo. Creating this
-                task flow helped me organize the purchasing process
-                and determine which screens I needed to design.
-                In my final design, I combined the order review
-                and checkout information into one page to simplify
-                the process.
-            </p>
-
-            <figure class="task-flow">
-                <a href="Images/TaskFlow.png"
-                target="_blank"
-                rel="noopener noreferrer">
-                    <img src="Images/TaskFlow.png"
-                        alt="Ticket purchasing task flow from the homepage
-                        through ticket selection, checkout, and confirmation">
-                </a>
-
-                <figcaption>
-                    Initial task flow for purchasing general admission tickets.
+     </p>
+    </div>
+    <h3>
+     Task flow
+    </h3>
+    <p>
+     Before creating my wireframes, I developed a task flow to outline the steps a user would need to take in order to purchase non-member tickets to the Cheyenne Mountain Zoo. Creating this task flow helped me organize the purchasing flow and determine which screens I needed to make for my design. In my final design, I combined the order review and checkout information into one page to simplify the process.
+    </p>
+    <figure class="task-flow">
+     <a href="Images/TaskFlow.png" rel="noopener noreferrer" target="_blank">
+      <img alt="Ticket purchasing task flow from the homepage
+                        through ticket selection, checkout, and confirmation" src="Images/TaskFlow.png"/>
+     </a>
+     <figcaption>
+      Initial task flow for purchasing general admission tickets.
                     Click to enlarge.
-                </figcaption>
-            </figure>
-
-<h3>Low fidelity wireframes</h3>
-
-<p>
-    I started by sketching low fidelity wireframes to explore
-    the layout and organization of each page without focusing
-    on visual details. My main priority was simplifying the
-    ticket purchasing process and making important information
-    easier to find. These sketches allowed me to establish
-    the structure of the website before moving into Figma.
-</p>
-
-<div class="wireframe-grid">
-
-    <figure>
-        <a href="Images/WF_Images/WF_Home1.JPG" target="_blank" rel="noopener">
-            <img src="Images/WF_Images/WF_Home1.JPG"
-                 alt="Low fidelity homepage sketch">
-        </a>
-        <figcaption>Homepage — part 1</figcaption>
+     </figcaption>
     </figure>
-
-    <figure>
-        <a href="Images/WF_Images/WF_Home2.JPG" target="_blank" rel="noopener">
-            <img src="Images/WF_Images/WF_Home2.JPG"
-                 alt="Second part of the homepage sketch">
-        </a>
-        <figcaption>Homepage — part 2</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/WF_Images/WF_ChooseTix.JPG" target="_blank" rel="noopener">
-            <img src="Images/WF_Images/WF_ChooseTix.JPG"
-                 alt="Low fidelity ticket options sketch">
-        </a>
-        <figcaption>Get tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/WF_Images/WF_PlanVisit_NonMem.JPG" target="_blank" rel="noopener">
-            <img src="Images/WF_Images/WF_PlanVisit_NonMem.JPG"
-                 alt="Low fidelity date and time selection sketch">
-        </a>
-        <figcaption>Non-member tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/WF_Images/WF_SelectTix.JPG" target="_blank" rel="noopener">
-            <img src="Images/WF_Images/WF_SelectTix.JPG"
-                 alt="Low fidelity ticket quantity selection sketch">
-        </a>
-        <figcaption>Select your tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/WF_Images/WF_Checkout.JPG" target="_blank" rel="noopener">
-            <img src="Images/WF_Images/WF_Checkout.JPG"
-                 alt="Low fidelity checkout sketch">
-        </a>
-        <figcaption>Checkout</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/WF_Images/WF_PurchaseConfirm.JPG" target="_blank" rel="noopener">
-            <img src="Images/WF_Images/WF_PurchaseConfirm.JPG"
-                 alt="Low fidelity purchase confirmation sketch">
-        </a>
-        <figcaption>Purchase confirmation</figcaption>
-    </figure>
-
-</div>
-
-<h3>Mid fidelity wireframes</h3>
-
-<p>
-    I transferred my initial sketches into Figma to create
+    <h3>
+     Low fidelity wireframes
+    </h3>
+    <p>
+     I started by sketching low fidelity wireframes to explore the layout and organization of each page without any design aspects. My main priority was simplifying the ticket purchasing flow and making important information easier to find (like ticket pricing). These sketches allowed me to establish the structure of the website before moving into Figma.
+    </p>
+    <div class="wireframe-grid">
+     <figure>
+      <a href="Images/WF_Images/WF_Home1.JPG" rel="noopener" target="_blank">
+       <img alt="Low fidelity homepage sketch" src="Images/WF_Images/WF_Home1.JPG"/>
+      </a>
+      <figcaption>
+       Homepage — part 1
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/WF_Images/WF_Home2.JPG" rel="noopener" target="_blank">
+       <img alt="Second part of the homepage sketch" src="Images/WF_Images/WF_Home2.JPG"/>
+      </a>
+      <figcaption>
+       Homepage — part 2
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/WF_Images/WF_ChooseTix.JPG" rel="noopener" target="_blank">
+       <img alt="Low fidelity ticket options sketch" src="Images/WF_Images/WF_ChooseTix.JPG"/>
+      </a>
+      <figcaption>
+       Get tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/WF_Images/WF_PlanVisit_NonMem.JPG" rel="noopener" target="_blank">
+       <img alt="Low fidelity date and time selection sketch" src="Images/WF_Images/WF_PlanVisit_NonMem.JPG"/>
+      </a>
+      <figcaption>
+       Non-member tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/WF_Images/WF_SelectTix.JPG" rel="noopener" target="_blank">
+       <img alt="Low fidelity ticket quantity selection sketch" src="Images/WF_Images/WF_SelectTix.JPG"/>
+      </a>
+      <figcaption>
+       Select your tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/WF_Images/WF_Checkout.JPG" rel="noopener" target="_blank">
+       <img alt="Low fidelity checkout sketch" src="Images/WF_Images/WF_Checkout.JPG"/>
+      </a>
+      <figcaption>
+       Checkout
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/WF_Images/WF_PurchaseConfirm.JPG" rel="noopener" target="_blank">
+       <img alt="Low fidelity purchase confirmation sketch" src="Images/WF_Images/WF_PurchaseConfirm.JPG"/>
+      </a>
+      <figcaption>
+       Purchase confirmation
+      </figcaption>
+     </figure>
+    </div>
+    <h3>
+     Mid fidelity wireframes
+    </h3>
+    <p>
+     I transferred my initial sketches into Figma to create
     mid fidelity wireframes. During this stage, I focused on
     spacing, alignment, visual hierarchy, and consistency
     between pages. Working without a finalized color palette
     allowed me to focus on the functionality and organization
     of the website before developing its visual identity.
-</p>
-
-<div class="wireframe-grid">
-
-    <figure>
-        <a href="Images/MF_Images/Home page.png" target="_blank" rel="noopener">
-            <img src="Images/MF_Images/Home page.png"
-                 alt="Mid fidelity homepage wireframe">
-        </a>
-        <figcaption>Homepage</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/MF_Images/MF_Get tickets.png" target="_blank" rel="noopener">
-            <img src="Images/MF_Images/MF_Get tickets.png"
-                 alt="Mid fidelity ticket options wireframe">
-        </a>
-        <figcaption>Get tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/MF_Images/MF_Non-member tickets.png" target="_blank" rel="noopener">
-            <img src="Images/MF_Images/MF_Non-member tickets.png"
-                 alt="Mid fidelity date and time selection wireframe">
-        </a>
-        <figcaption>Non-member tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/MF_Images/MF_Select your tickets.png" target="_blank" rel="noopener">
-            <img src="Images/MF_Images/MF_Select your tickets.png"
-                 alt="Mid fidelity ticket quantity selection wireframe">
-        </a>
-        <figcaption>Select your tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/MF_Images/MF_Checkout-1.png" target="_blank" rel="noopener">
-            <img src="Images/MF_Images/MF_Checkout-1.png"
-                 alt="Mid fidelity checkout wireframe">
-        </a>
-        <figcaption>Checkout</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/MF_Images/MF_Purchase confirmation.png" target="_blank" rel="noopener">
-            <img src="Images/MF_Images/MF_Purchase confirmation.png"
-                 alt="Mid fidelity purchase confirmation wireframe">
-        </a>
-        <figcaption>Purchase confirmation</figcaption>
-    </figure>
-
-</div>
-
-<h3>High fidelity interactive prototype</h3>
-
-<p>
-    For my high fidelity prototype, I introduced a nature-inspired
-    color palette using greens, blues, and browns to reflect the
-    zoo's mountain setting. I incorporated animal photography,
-    rounded corners, consistent buttons, and reusable components
-    to create a cohesive visual experience. I then connected
-    my screens in Figma to allow users to complete the process
-    of purchasing two adult admission tickets as a guest.
-    I also created an interactive zoo map that allows visitors
-    to learn more about the animal exhibits.
-</p>
-
-<div class="wireframe-grid">
-
-    <figure>
-        <a href="Images/Final Images/Home page.png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Home page.png"
-                 alt="High fidelity homepage design">
-        </a>
-        <figcaption>Homepage</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/Final Images/Get tickets.png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Get tickets.png"
-                 alt="High fidelity member and non-member ticket options">
-        </a>
-        <figcaption>Get tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/Final Images/Non-member tickets.png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Non-member tickets.png"
-                 alt="High fidelity date and time selection page">
-        </a>
-        <figcaption>Non-member tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/Final Images/Select your tickets.png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Select your tickets.png"
-                 alt="High fidelity ticket quantity selection page">
-        </a>
-        <figcaption>Select your tickets</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/Final Images/Checkout.png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Checkout.png"
-                 alt="High fidelity guest checkout page">
-        </a>
-        <figcaption>Checkout</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/Final Images/Purchase confirmation.png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Purchase confirmation.png"
-                 alt="High fidelity purchase confirmation page">
-        </a>
-        <figcaption>Purchase confirmation</figcaption>
-    </figure>
-
-</div>
-
-<h3>Interactive states</h3>
-
-<p>
-    I created default and filled-in states to demonstrate
-    how the website responds to user interactions, including
-    selecting a date and time, adjusting ticket quantities,
-    and entering contact and payment information.
-</p>
-
-<div class="wireframe-grid">
-
-    <figure>
-        <a href="Images/Final Images/Non-member tickets (filled in).png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Non-member tickets (filled in).png"
-                 alt="Date and time selection with completed selections">
-        </a>
-        <figcaption>Date and time selected</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/Final Images/Select your tickets (filled in).png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Select your tickets (filled in).png"
-                 alt="Ticket selection with two adult tickets selected">
-        </a>
-        <figcaption>Two adult tickets selected</figcaption>
-    </figure>
-
-    <figure>
-        <a href="Images/Final Images/Checkout (filled in).png" target="_blank" rel="noopener">
-            <img src="Images/Final Images/Checkout (filled in).png"
-                 alt="Checkout with completed contact and payment fields">
-        </a>
-        <figcaption>Completed checkout form</figcaption>
-    </figure>
-
-    </div>
-
-    <h3>Interactive zoo map</h3>
-
-    <p>
-        In addition to the ticket purchasing experience, I designed
-        an interactive zoo map to help visitors explore the zoo.
-        Users can select information icons to learn more about
-        specific animal exhibits.
     </p>
-
+    <div class="wireframe-grid">
+     <figure>
+      <a href="Images/MF_Images/Home page.png" rel="noopener" target="_blank">
+       <img alt="Mid fidelity homepage wireframe" src="Images/MF_Images/Home page.png"/>
+      </a>
+      <figcaption>
+       Homepage
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/MF_Images/MF_Get tickets.png" rel="noopener" target="_blank">
+       <img alt="Mid fidelity ticket options wireframe" src="Images/MF_Images/MF_Get tickets.png"/>
+      </a>
+      <figcaption>
+       Get tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/MF_Images/MF_Non-member tickets.png" rel="noopener" target="_blank">
+       <img alt="Mid fidelity date and time selection wireframe" src="Images/MF_Images/MF_Non-member tickets.png"/>
+      </a>
+      <figcaption>
+       Non-member tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/MF_Images/MF_Select your tickets.png" rel="noopener" target="_blank">
+       <img alt="Mid fidelity ticket quantity selection wireframe" src="Images/MF_Images/MF_Select your tickets.png"/>
+      </a>
+      <figcaption>
+       Select your tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/MF_Images/MF_Checkout-1.png" rel="noopener" target="_blank">
+       <img alt="Mid fidelity checkout wireframe" src="Images/MF_Images/MF_Checkout-1.png"/>
+      </a>
+      <figcaption>
+       Checkout
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/MF_Images/MF_Purchase confirmation.png" rel="noopener" target="_blank">
+       <img alt="Mid fidelity purchase confirmation wireframe" src="Images/MF_Images/MF_Purchase confirmation.png"/>
+      </a>
+      <figcaption>
+       Purchase confirmation
+      </figcaption>
+     </figure>
+    </div>
+    <h3>
+     High fidelity interactive prototype
+    </h3>
+    <p>
+     For my high fidelity prototype, I introduced a nature-inspired color palette using greens, blues, and browns to reflect the zoo's mountain setting. I incorporated animal photography, rounded corners, consistent buttons, and reusable components to create a cohesive visual experience. I then connected my screens in Figma’s prototyping tool to allow users to complete the process of purchasing two adult admission tickets as a guest. I also created an interactive zoo map that allows visitors to learn more about the animal exhibits.
+    </p>
+    <div class="wireframe-grid">
+     <figure>
+      <a href="Images/Final Images/Home page.png" rel="noopener" target="_blank">
+       <img alt="High fidelity homepage design" src="Images/Final Images/Home page.png"/>
+      </a>
+      <figcaption>
+       Homepage
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Get tickets.png" rel="noopener" target="_blank">
+       <img alt="High fidelity member and non-member ticket options" src="Images/Final Images/Get tickets.png"/>
+      </a>
+      <figcaption>
+       Get tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Non-member tickets.png" rel="noopener" target="_blank">
+       <img alt="High fidelity date and time selection page" src="Images/Final Images/Non-member tickets.png"/>
+      </a>
+      <figcaption>
+       Non-member tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Select your tickets.png" rel="noopener" target="_blank">
+       <img alt="High fidelity ticket quantity selection page" src="Images/Final Images/Select your tickets.png"/>
+      </a>
+      <figcaption>
+       Select your tickets
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Checkout.png" rel="noopener" target="_blank">
+       <img alt="High fidelity guest checkout page" src="Images/Final Images/Checkout.png"/>
+      </a>
+      <figcaption>
+       Checkout
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Purchase confirmation.png" rel="noopener" target="_blank">
+       <img alt="High fidelity purchase confirmation page" src="Images/Final Images/Purchase confirmation.png"/>
+      </a>
+      <figcaption>
+       Purchase confirmation
+      </figcaption>
+     </figure>
+    </div>
+    <h3>
+     Interactive states
+    </h3>
+    <div class="wireframe-grid">
+     <figure>
+      <a href="Images/Final Images/Non-member tickets (filled in).png" rel="noopener" target="_blank">
+       <img alt="Date and time selection with completed selections" src="Images/Final Images/Non-member tickets (filled in).png"/>
+      </a>
+      <figcaption>
+       Date and time selected
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Select your tickets (filled in).png" rel="noopener" target="_blank">
+       <img alt="Ticket selection with two adult tickets selected" src="Images/Final Images/Select your tickets (filled in).png"/>
+      </a>
+      <figcaption>
+       Two adult tickets selected
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Checkout (filled in).png" rel="noopener" target="_blank">
+       <img alt="Checkout with completed contact and payment fields" src="Images/Final Images/Checkout (filled in).png"/>
+      </a>
+      <figcaption>
+       Completed checkout form
+      </figcaption>
+     </figure>
+    </div>
+    <h3>
+     Interactive zoo map
+    </h3>
     <div class="wireframe-grid two-columns">
-
-        <figure>
-            <a href="Images/Final Images/Zoo map.png" target="_blank" rel="noopener">
-                <img src="Images/Final Images/Zoo map.png"
-                    alt="Default interactive zoo map">
-            </a>
-            <figcaption>Default zoo map</figcaption>
-        </figure>
-
-        <figure>
-            <a href="Images/Final Images/Zoo map (clicked).png" target="_blank" rel="noopener">
-                <img src="Images/Final Images/Zoo map (clicked).png"
-                    alt="Zoo map displaying information about tapirs and bears">
-            </a>
-            <figcaption>Animal information popup</figcaption>
-        </figure>
-
+     <figure>
+      <a href="Images/Final Images/Zoo map.png" rel="noopener" target="_blank">
+       <img alt="Default interactive zoo map" src="Images/Final Images/Zoo map.png"/>
+      </a>
+      <figcaption>
+       Default zoo map
+      </figcaption>
+     </figure>
+     <figure>
+      <a href="Images/Final Images/Zoo map (clicked).png" rel="noopener" target="_blank">
+       <img alt="Zoo map displaying information about tapirs and bears" src="Images/Final Images/Zoo map (clicked).png"/>
+      </a>
+      <figcaption>
+       Animal information popup
+      </figcaption>
+     </figure>
     </div>
-
     <div class="prototype-link">
-        <a class="prototype-button"
-        href="https://www.figma.com/design/lBHwcOjrBcPzTqvx83upCj/Tilly-Sumner?node-id=1-61&amp;t=VNoy0U3s6c8VHDYm-1"
-        target="_blank"
-        rel="noopener noreferrer">
-            Explore the final Figma design ↗
-        </a>
+     <a class="prototype-button" href="https://www.figma.com/design/lBHwcOjrBcPzTqvx83upCj/Tilly-Sumner?node-id=1-61&amp;t=VNoy0U3s6c8VHDYm-1" rel="noopener noreferrer" target="_blank">
+      Explore the final Figma design ↗
+     </a>
     </div>
-
-    <h3>Instructor feedback</h3>
-
+    <h3>
+     Instructor feedback
+    </h3>
     <p>
-        I did not receive additional instructor feedback on my
-        second high fidelity prototype. For my final revisions,
-        I focused on incorporating feedback from user testing
-        and reviewing my designs against the project requirements,
-        including spacing, alignment, color contrast, and consistency.
+     I did not receive additional instructor feedback on my second high fidelity prototype (or I couldn’t find it). So for my final revisions, I focused on incorporating feedback from the first high fidelity user testing and reviewing my designs against the project requirements.
     </p>
-
-
-        </section>
-
-        <section class="section" id="evaluation">
-
-            <p class="eyebrow">04 — EVALUATION AND RESULTS</p>
-
-            <h2>Testing and refining the experience</h2>
-
-            <h3>User testing process and pain points</h3>
-
-            <p>
-                I conducted three in-person usability tests of my high
-                fidelity prototype to identify areas that needed improvement.
-                I asked participants to navigate the website and complete
-                the ticket purchasing process while sharing their thoughts.
-                Some of the main concerns were inconsistent spacing,
-                unbalanced layouts, and buttons that blended into their
-                backgrounds. Users also felt that certain headings and
-                important information, such as the zoo's hours, needed
-                to stand out more. The feedback helped me identify ways
-                to improve visual consistency and simplify navigation.
-            </p>
-
-            <div class="testing-grid">
-
-            <figure class="testing-image">
-                <a href="Images/UserTesting1.png"
-                target="_blank"
-                rel="noopener noreferrer">
-                    <img src="Images/UserTesting1.png"
-                        alt="Usability testing notes and feedback, part one">
-                </a>
-                <figcaption>
-                    User testing notes — part 1
-                </figcaption>
-            </figure>
-
-            <figure class="testing-image">
-                <a href="Images/UserTesting2.png"
-                target="_blank"
-                rel="noopener noreferrer">
-                    <img src="Images/UserTesting2.png"
-                        alt="Usability testing notes and feedback, part two">
-                </a>
-                <figcaption>
-                    User testing notes — part 2
-                </figcaption>
-            </figure>
-
-            </div>
-
-                        <h3>Updates based on user feedback</h3>
-
-                        <p>
-                            Based on the feedback I received, I refined the spacing
-                            and alignment throughout my designs to create a more
-                            consistent layout. I adjusted the color palette and
-                            improved the visual hierarchy to make important
-                            information easier to notice. I also refined buttons,
-                            cards, and other elements throughout the ticket purchasing
-                            process. These changes helped create a more cohesive
-                            and organized experience.
-                        </p>
-
-                        <div class="feedback-grid">
-
-                            <div class="feedback-heading">User feedback</div>
-                            <div class="feedback-heading">Design improvements</div>
-
-                            <div class="feedback-card">
-                                <h4>Inconsistent spacing</h4>
-                                <p>
-                                    Some sections felt unbalanced, with inconsistent
-                                    spacing between text, buttons, and other elements.
-                                </p>
-                            </div>
-
-                            <div class="improvement-card">
-                                <h4>Consistent spacing and alignment</h4>
-                                <p>
-                                    Refined the layout using consistent spacing
-                                    and increments of 8 pixels.
-                                </p>
-                            </div>
-
-                            <div class="feedback-card">
-                                <h4>Color combinations</h4>
-                                <p>
-                                    Some buttons and cards blended into their
-                                    surroundings and lacked visual distinction.
-                                </p>
-                            </div>
-
-                            <div class="improvement-card">
-                                <h4>Refined color palette</h4>
-                                <p>
-                                    Developed a more cohesive palette of greens,
-                                    blues, browns, and cream, with more distinct
-                                    button styles.
-                                </p>
-                            </div>
-
-                            <div class="feedback-card">
-                                <h4>Weak visual hierarchy</h4>
-                                <p>
-                                    Important headings and visitor information
-                                    did not always stand out enough.
-                                </p>
-                            </div>
-
-                            <div class="improvement-card">
-                                <h4>Clearer visual hierarchy</h4>
-                                <p>
-                                    Refined typography, headings, and the
-                                    organization of important information.
-                                </p>
-                            </div>
-
-                            <div class="feedback-card">
-                                <h4>Confusing navigation</h4>
-                                <p>
-                                    Choosing between member and non-member
-                                    tickets could be confusing for some visitors.
-                                </p>
-                            </div>
-
-                            <div class="improvement-card">
-                                <h4>Clearer ticket options</h4>
-                                <p>
-                                    Refined the ticket option cards and button
-                                    styles to make the available choices easier
-                                    to distinguish.
-                                </p>
-                            </div>
-
-            </div>
-
-        </section>
-        
-        <section class="section" id="reflection">
-
-            <p class="eyebrow">05 — REFLECTION</p>
-
-            <h2>Looking back and moving forward</h2>
-
-            <h3>Future plans</h3>
-
-            <p>
-                If I were to continue working on this project, I would
-                like to expand the redesign to include more pages of
-                the Cheyenne Mountain Zoo website. I would also develop
-                a mobile version, since many visitors may access the
-                website on their phones while planning or during their
-                visit. I would conduct additional usability and accessibility
-                testing to better understand how the website works for
-                visitors with different needs and levels of experience
-                with technology.
-            </p>
-
-            <h3>Conclusion</h3>
-
-            <p>
-                This project helped me better understand the importance
-                of designing around the needs of users rather than
-                focusing solely on aesthetics. Throughout the design
-                process, I learned how small decisions involving spacing,
-                color, typography, and navigation can have a significant
-                impact on the overall user experience. User testing
-                helped me recognize issues that I had not noticed in
-                my own designs and gave me a better understanding of
-                how other people interact with websites. I am proud
-                of how much my design evolved throughout this project
-                and how I was able to create a more cohesive and
-                intuitive experience.
-            </p>
-
-            <div class="final-project">
-
-                <p class="eyebrow">THE FINAL DESIGN</p>
-
-                <h3>A better zoo experience starts online.</h3>
-
-                <p>
-                    Explore the redesigned Cheyenne Mountain Zoo
-                    website and ticket purchasing experience.
-                </p>
-
-                <a class="prototype-button"
-                href="https://www.figma.com/design/lBHwcOjrBcPzTqvx83upCj/Tilly-Sumner?node-id=1-61&amp;t=VNoy0U3s6c8VHDYm-1"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Explore the final Figma design ↗
-                </a>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>Designed by Mathilde Sumner · 2026</p>
-        <a href="#main">Back to top ↑</a>
-    </footer>
-
-</body>
-
+   </section>
+   <section class="section" id="evaluation">
+    <p class="eyebrow">
+     04 — EVALUATION AND RESULTS
+    </p>
+    <h2>
+     Testing and refining the experience
+    </h2>
+    <h3>
+     User testing process and pain points
+    </h3>
+    <p>
+     I conducted three in-person usability tests of my high fidelity prototype to identify areas that needed improvement. I asked participants to navigate the website and complete the ticket purchasing flow while sharing their thoughts. Some of the main concerns were inconsistent spacing, unbalanced layouts, and buttons that blended into their backgrounds. Users also felt that certain headings and important information, such as the zoo's hours, needed to stand out more. The feedback helped me identify ways to improve visual consistency and simplify navigation.
+    </p>
+    <div class="testing-grid">
+     <figure class="testing-image">
+      <a href="Images/UserTesting1.png" rel="noopener noreferrer" target="_blank">
+       <img alt="Usability testing notes and feedback, part one" src="Images/UserTesting1.png"/>
+      </a>
+      <figcaption>
+       User testing notes — part 1
+      </figcaption>
+     </figure>
+     <figure class="testing-image">
+      <a href="Images/UserTesting2.png" rel="noopener noreferrer" target="_blank">
+       <img alt="Usability testing notes and feedback, part two" src="Images/UserTesting2.png"/>
+      </a>
+      <figcaption>
+       User testing notes — part 2
+      </figcaption>
+     </figure>
+    </div>
+    <h3>
+     Updates based on user feedback
+    </h3>
+    <p>
+     Based on the feedback I received, I refined the spacing and alignment throughout my designs to create a more consistent layout. I adjusted the color palette and improved the visual hierarchy to make important information easier to notice. I also refined buttons, cards, and other elements throughout the ticket purchasing flow.
+    </p>
+   </section>
+   <section class="section" id="reflection">
+    <p class="eyebrow">
+     05 — REFLECTION
+    </p>
+    <h2>
+     Looking back and moving forward
+    </h2>
+    <h3>
+     Future plans
+    </h3>
+    <p>
+     If I were to continue working on this project, I would like to expand the redesign to include more pages of the Cheyenne Mountain Zoo website. I would also develop a mobile version, since many visitors may want to access the website on their phones or use an app. I would also like to conduct additional usability and accessibility testing in order to better understand how the website would work for visitors with different needs and levels of experience with technology.
+    </p>
+    <h3>
+     Conclusion
+    </h3>
+    <p>
+     I learned a ton with the project and the class in general. I learned about all the different ways you can make things look better and make more sense that I never would have thought about before. Throughout the design process I spent a lot of time focusing on the spacing of everything, making sure that it aligned on the grid and everything was spaced by a multiple of 8. The user testing was frustrating at times but helped to open my eyes to issues I hadn't noticed and made me realize that it will never be perfect on the first try. I’m so proud of how my prototype turned out and how much my design skills evolved throughout the process.
+    </p>
+    <div class="final-project">
+     <p class="eyebrow">
+      THE FINAL DESIGN
+     </p>
+     <a class="prototype-button" href="https://www.figma.com/design/lBHwcOjrBcPzTqvx83upCj/Tilly-Sumner?node-id=1-61&amp;t=VNoy0U3s6c8VHDYm-1" rel="noopener noreferrer" target="_blank">
+      Explore the final Figma design ↗
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <p>
+    Designed by Mathilde Sumner · 2026
+   </p>
+   <a href="#main">
+    Back to top ↑
+   </a>
+  </footer>
+ </body>
 </html>
