@@ -563,3 +563,87 @@ figcaption {
         margin-bottom: 16px;
     }
 }
+.testing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 32px 0 48px;
+}
+
+.testing-grid .testing-image {
+    margin: 0;
+    max-width: none;
+    background-color: white;
+    border: 1px solid var(--sage);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.testing-grid img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .testing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testing-grid img {
+        height: auto;
+    }
+}
+
+#reflection {
+    border-top: 1px solid var(--sage);
+}
+
+.final-project {
+    background-color: var(--forest);
+    color: var(--cream);
+    border-radius: 16px;
+    padding: 48px 32px;
+    margin-top: 48px;
+    text-align: center;
+}
+
+.final-project .eyebrow {
+    color: var(--sage);
+    margin: 0 0 16px;
+}
+
+.final-project h3 {
+    color: var(--cream);
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 0 0 16px;
+}
+
+.final-project p {
+    max-width: 600px;
+    margin: 0 auto 16px;
+}
+
+.final-project .prototype-button {
+    background-color: var(--cream);
+    color: var(--forest);
+}
+
+.final-project .prototype-button:hover {
+    background-color: var(--sage);
+}
+
+.final-project .prototype-button:focus-visible {
+    outline-color: var(--sky);
+}
+
+@media (max-width: 600px) {
+    .final-project {
+        padding: 32px 24px;
+    }
+
+    .final-project h3 {
+        font-size: 26px;
+    }
+}
